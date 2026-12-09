@@ -1,9 +1,9 @@
 "date","station_triplet","station_name","elevation_ft","group","swe_in","depth_in","temp_f","precip_in","precip_wytd_in","median_swe_in","median_precip_wytd_in","pct_median"
 2026-12-07,"418:WA:SNTL","Corral Pass",5810,"rainier",4,14,31.3,0.3,6.9,8,15.3,50
-2026-12-07,"642:WA:SNTL","Morse Lake",5400,"rainier",9.1,31,34.9,NA,14.4,12,25.2,76
-2026-12-07,"1085:WA:SNTL","Cayuse Pass",5260,"rainier",3.2,NA,32.4,NA,NA,12,21,27
+2026-12-07,"642:WA:SNTL","Morse Lake",5400,"rainier",9.1,31,34.9,0,14.5,12,25.2,76
+2026-12-07,"1085:WA:SNTL","Cayuse Pass",5260,"rainier",3.2,9,32.4,NA,NA,12,21,27
 2026-12-07,"679:WA:SNTL","Paradise",5150,"rainier",3.5,12,32.7,0.2,16.6,15.1,32.8,23
-2026-12-07,"375:WA:SNTL","Bumping Ridge",4600,"rainier",2.1,7,34.7,NA,12.1,5.2,21.3,40
+2026-12-07,"375:WA:SNTL","Bumping Ridge",4600,"rainier",2.1,7,34.7,0,12.2,5.2,21.3,40
 2026-12-07,"672:WA:SNTL","Olallie Meadows",4010,"regional",2.2,4,37.6,0.9,13.6,9.8,36.6,22
 2026-12-07,"1257:WA:SNTL","Skate Creek",3770,"rainier",0.2,0,36.1,0.4,13.3,NA,NA,NA
 2026-12-07,"420:WA:SNTL","Cougar Mountain",3210,"regional",0,0,40.6,0.3,12.6,3.1,27.3,0

@@ -135,7 +135,7 @@ date,station_triplet,station_name,elevation_ft,group,swe_in,depth_in,temp_f,prec
 2026-12-04,1085:WA:SNTL,Cayuse Pass,5260,rainier,3.1,12.0,29.7,,,11.4,18.7
 2026-12-05,1085:WA:SNTL,Cayuse Pass,5260,rainier,3.1,11.0,31.8,,,11.5,19.6
 2026-12-06,1085:WA:SNTL,Cayuse Pass,5260,rainier,3.1,10.0,28.6,,,11.5,20.6
-2026-12-07,1085:WA:SNTL,Cayuse Pass,5260,rainier,3.2,,32.4,,,12.0,21.0
+2026-12-07,1085:WA:SNTL,Cayuse Pass,5260,rainier,3.2,9.0,32.4,,,12.0,21.0
 2026-12-08,1085:WA:SNTL,Cayuse Pass,5260,rainier,,,,,,11.6,21.4
 2026-10-01,642:WA:SNTL,Morse Lake,5400,rainier,0.0,0.0,47.1,0.0,0.0,0.0,0.0
 2026-10-02,642:WA:SNTL,Morse Lake,5400,rainier,0.0,0.0,40.3,0.0,0.0,0.0,0.2
@@ -204,7 +204,7 @@ date,station_triplet,station_name,elevation_ft,group,swe_in,depth_in,temp_f,prec
 2026-12-04,642:WA:SNTL,Morse Lake,5400,rainier,9.0,33.0,28.8,0.1,14.4,11.0,23.4
 2026-12-05,642:WA:SNTL,Morse Lake,5400,rainier,9.0,32.0,24.4,0.0,14.4,11.6,24.6
 2026-12-06,642:WA:SNTL,Morse Lake,5400,rainier,9.0,31.0,25.5,0.1,14.5,11.8,25.2
-2026-12-07,642:WA:SNTL,Morse Lake,5400,rainier,9.1,31.0,34.9,,14.4,12.0,25.2
+2026-12-07,642:WA:SNTL,Morse Lake,5400,rainier,9.1,31.0,34.9,0.0,14.5,12.0,25.2
 2026-12-08,642:WA:SNTL,Morse Lake,5400,rainier,,,,,,12.8,25.3
 2026-10-01,418:WA:SNTL,Corral Pass,5810,rainier,0.0,0.0,47.8,0.0,0.0,0.0,0.0
 2026-10-02,418:WA:SNTL,Corral Pass,5810,rainier,0.0,0.0,48.6,0.0,0.0,0.0,0.1
@@ -342,7 +342,7 @@ date,station_triplet,station_name,elevation_ft,group,swe_in,depth_in,temp_f,prec
 2026-12-04,375:WA:SNTL,Bumping Ridge,4600,rainier,2.0,6.0,25.9,0.0,12.1,4.7,21.0
 2026-12-05,375:WA:SNTL,Bumping Ridge,4600,rainier,1.9,6.0,27.5,0.0,12.1,4.6,21.2
 2026-12-06,375:WA:SNTL,Bumping Ridge,4600,rainier,2.0,6.0,27.9,0.1,12.2,5.0,21.2
-2026-12-07,375:WA:SNTL,Bumping Ridge,4600,rainier,2.1,7.0,34.7,,12.1,5.2,21.3
+2026-12-07,375:WA:SNTL,Bumping Ridge,4600,rainier,2.1,7.0,34.7,0.0,12.2,5.2,21.3
 2026-12-08,375:WA:SNTL,Bumping Ridge,4600,rainier,,,,,,5.6,21.6
 2026-10-01,1257:WA:SNTL,Skate Creek,3770,rainier,0.0,0.0,48.4,0.0,0.0,,
 2026-10-02,1257:WA:SNTL,Skate Creek,3770,rainier,0.0,0.0,47.1,0.0,0.0,,
