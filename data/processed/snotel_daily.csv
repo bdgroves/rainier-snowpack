@@ -79,7 +79,8 @@ date,station_triplet,station_name,elevation_ft,group,swe_in,depth_in,temp_f,prec
 2026-12-17,679:WA:SNTL,Paradise,5150,rainier,11.2,44.0,31.3,1.0,27.1,19.4,39.8
 2026-12-18,679:WA:SNTL,Paradise,5150,rainier,13.3,53.0,27.3,1.6,28.7,20.2,40.3
 2026-12-19,679:WA:SNTL,Paradise,5150,rainier,13.9,56.0,22.6,0.7,29.4,22.2,40.4
-2026-12-20,679:WA:SNTL,Paradise,5150,rainier,,,,,,22.5,40.6
+2026-12-20,679:WA:SNTL,Paradise,5150,rainier,16.0,72.0,18.9,1.2,30.6,22.5,40.6
+2026-12-21,679:WA:SNTL,Paradise,5150,rainier,,,,,,22.4,41.0
 2026-10-01,1085:WA:SNTL,Cayuse Pass,5260,rainier,0.0,0.0,49.8,,,0.0,0.0
 2026-10-02,1085:WA:SNTL,Cayuse Pass,5260,rainier,0.0,0.0,48.9,,,0.0,0.1
 2026-10-03,1085:WA:SNTL,Cayuse Pass,5260,rainier,0.0,0.0,54.7,,,0.0,0.2
@@ -160,7 +161,8 @@ date,station_triplet,station_name,elevation_ft,group,swe_in,depth_in,temp_f,prec
 2026-12-17,1085:WA:SNTL,Cayuse Pass,5260,rainier,7.9,41.0,31.6,,,14.2,24.4
 2026-12-18,1085:WA:SNTL,Cayuse Pass,5260,rainier,9.8,,28.9,,,15.8,25.2
 2026-12-19,1085:WA:SNTL,Cayuse Pass,5260,rainier,10.6,,25.0,,,17.0,25.8
-2026-12-20,1085:WA:SNTL,Cayuse Pass,5260,rainier,,,,,,17.6,26.6
+2026-12-20,1085:WA:SNTL,Cayuse Pass,5260,rainier,13.2,,21.0,,,17.6,26.6
+2026-12-21,1085:WA:SNTL,Cayuse Pass,5260,rainier,,,,,,17.9,26.9
 2026-10-01,642:WA:SNTL,Morse Lake,5400,rainier,0.0,0.0,47.1,0.0,0.0,0.0,0.0
 2026-10-02,642:WA:SNTL,Morse Lake,5400,rainier,0.0,0.0,40.3,0.0,0.0,0.0,0.2
 2026-10-03,642:WA:SNTL,Morse Lake,5400,rainier,0.0,0.0,42.3,0.0,0.0,0.0,0.2
@@ -241,7 +243,8 @@ date,station_triplet,station_name,elevation_ft,group,swe_in,depth_in,temp_f,prec
 2026-12-17,642:WA:SNTL,Morse Lake,5400,rainier,13.6,49.0,33.3,0.4,20.0,16.5,29.6
 2026-12-18,642:WA:SNTL,Morse Lake,5400,rainier,15.0,59.0,29.5,1.3,21.3,16.6,30.2
 2026-12-19,642:WA:SNTL,Morse Lake,5400,rainier,15.7,64.0,23.7,0.8,22.1,17.5,30.7
-2026-12-20,642:WA:SNTL,Morse Lake,5400,rainier,,,,,,18.4,31.4
+2026-12-20,642:WA:SNTL,Morse Lake,5400,rainier,18.1,77.0,21.0,1.9,24.0,18.4,31.4
+2026-12-21,642:WA:SNTL,Morse Lake,5400,rainier,,,,,,18.3,32.0
 2026-10-01,418:WA:SNTL,Corral Pass,5810,rainier,0.0,0.0,47.8,0.0,0.0,0.0,0.0
 2026-10-02,418:WA:SNTL,Corral Pass,5810,rainier,0.0,0.0,48.6,0.0,0.0,0.0,0.1
 2026-10-03,418:WA:SNTL,Corral Pass,5810,rainier,0.0,0.0,51.4,0.0,0.0,0.0,0.1
@@ -322,7 +325,8 @@ date,station_triplet,station_name,elevation_ft,group,swe_in,depth_in,temp_f,prec
 2026-12-17,418:WA:SNTL,Corral Pass,5810,rainier,9.3,39.0,31.3,0.4,11.3,10.4,18.3
 2026-12-18,418:WA:SNTL,Corral Pass,5810,rainier,11.0,54.0,24.6,1.2,12.5,11.3,18.4
 2026-12-19,418:WA:SNTL,Corral Pass,5810,rainier,11.7,60.0,19.8,0.5,13.0,11.3,18.8
-2026-12-20,418:WA:SNTL,Corral Pass,5810,rainier,,,,,,11.8,19.5
+2026-12-20,418:WA:SNTL,Corral Pass,5810,rainier,13.7,72.0,16.0,1.1,14.1,11.8,19.5
+2026-12-21,418:WA:SNTL,Corral Pass,5810,rainier,,,,,,12.2,19.5
 2026-10-01,375:WA:SNTL,Bumping Ridge,4600,rainier,0.0,0.0,47.1,0.0,0.0,0.0,0.0
 2026-10-02,375:WA:SNTL,Bumping Ridge,4600,rainier,0.0,0.0,43.0,0.0,0.0,0.0,0.1
 2026-10-03,375:WA:SNTL,Bumping Ridge,4600,rainier,0.0,0.0,47.5,0.0,0.0,0.0,0.2
@@ -403,7 +407,8 @@ date,station_triplet,station_name,elevation_ft,group,swe_in,depth_in,temp_f,prec
 2026-12-17,375:WA:SNTL,Bumping Ridge,4600,rainier,4.2,19.0,32.0,0.6,17.0,7.6,24.0
 2026-12-18,375:WA:SNTL,Bumping Ridge,4600,rainier,5.9,31.0,29.3,1.7,18.7,7.8,24.6
 2026-12-19,375:WA:SNTL,Bumping Ridge,4600,rainier,6.4,35.0,23.9,0.6,19.3,8.3,25.2
-2026-12-20,375:WA:SNTL,Bumping Ridge,4600,rainier,,,,,,8.5,25.2
+2026-12-20,375:WA:SNTL,Bumping Ridge,4600,rainier,7.6,42.0,21.6,1.3,20.6,8.5,25.2
+2026-12-21,375:WA:SNTL,Bumping Ridge,4600,rainier,,,,,,8.5,25.2
 2026-10-01,1257:WA:SNTL,Skate Creek,3770,rainier,0.0,0.0,48.4,0.0,0.0,,
 2026-10-02,1257:WA:SNTL,Skate Creek,3770,rainier,0.0,0.0,47.1,0.0,0.0,,
 2026-10-03,1257:WA:SNTL,Skate Creek,3770,rainier,0.0,0.0,55.2,0.0,0.0,,
@@ -484,7 +489,8 @@ date,station_triplet,station_name,elevation_ft,group,swe_in,depth_in,temp_f,prec
 2026-12-17,1257:WA:SNTL,Skate Creek,3770,rainier,4.7,15.0,32.0,0.8,22.5,,
 2026-12-18,1257:WA:SNTL,Skate Creek,3770,rainier,5.3,12.0,30.6,1.5,24.0,,
 2026-12-19,1257:WA:SNTL,Skate Creek,3770,rainier,6.2,12.0,27.3,1.0,25.0,,
-2026-12-20,1257:WA:SNTL,Skate Creek,3770,rainier,,,,,,,
+2026-12-20,1257:WA:SNTL,Skate Creek,3770,rainier,8.1,12.0,23.7,1.5,26.5,,
+2026-12-21,1257:WA:SNTL,Skate Creek,3770,rainier,,,,,,,
 2026-10-01,941:WA:SNTL,Mowich,3170,rainier,0.0,0.0,55.2,0.0,0.0,0.0,0.0
 2026-10-02,941:WA:SNTL,Mowich,3170,rainier,0.0,0.0,50.4,0.0,0.0,0.0,0.1
 2026-10-03,941:WA:SNTL,Mowich,3170,rainier,0.0,0.0,59.0,0.0,0.0,0.0,0.2
@@ -565,7 +571,8 @@ date,station_triplet,station_name,elevation_ft,group,swe_in,depth_in,temp_f,prec
 2026-12-17,941:WA:SNTL,Mowich,3170,rainier,0.6,2.0,41.9,0.0,13.8,0.5,17.8
 2026-12-18,941:WA:SNTL,Mowich,3170,rainier,0.8,3.0,31.6,1.1,14.9,0.4,17.9
 2026-12-19,941:WA:SNTL,Mowich,3170,rainier,1.3,8.0,28.9,0.6,15.5,0.4,18.0
-2026-12-20,941:WA:SNTL,Mowich,3170,rainier,,,,,,0.4,18.0
+2026-12-20,941:WA:SNTL,Mowich,3170,rainier,2.5,19.0,25.3,1.4,16.9,0.4,18.0
+2026-12-21,941:WA:SNTL,Mowich,3170,rainier,,,,,,0.4,18.2
 2026-10-01,928:WA:SNTL,Huckleberry Creek,2250,rainier,0.0,0.0,47.1,0.0,0.0,0.0,0.0
 2026-10-02,928:WA:SNTL,Huckleberry Creek,2250,rainier,0.0,0.0,51.6,0.0,0.0,0.0,0.1
 2026-10-03,928:WA:SNTL,Huckleberry Creek,2250,rainier,0.0,0.0,47.8,0.0,0.0,0.0,0.1
@@ -646,7 +653,8 @@ date,station_triplet,station_name,elevation_ft,group,swe_in,depth_in,temp_f,prec
 2026-12-17,928:WA:SNTL,Huckleberry Creek,2250,rainier,0.7,1.0,38.5,0.2,10.8,0.6,14.0
 2026-12-18,928:WA:SNTL,Huckleberry Creek,2250,rainier,0.6,0.0,32.4,1.3,12.1,0.5,14.0
 2026-12-19,928:WA:SNTL,Huckleberry Creek,2250,rainier,1.1,5.0,31.5,0.6,12.7,0.5,14.1
-2026-12-20,928:WA:SNTL,Huckleberry Creek,2250,rainier,,,,,,0.6,14.3
+2026-12-20,928:WA:SNTL,Huckleberry Creek,2250,rainier,1.9,14.0,28.6,0.6,13.3,0.6,14.3
+2026-12-21,928:WA:SNTL,Huckleberry Creek,2250,rainier,,,,,,0.7,14.3
 2026-10-01,672:WA:SNTL,Olallie Meadows,4010,regional,0.0,0.0,49.6,0.0,0.0,0.0,0.1
 2026-10-02,672:WA:SNTL,Olallie Meadows,4010,regional,0.0,0.0,47.7,0.0,0.0,0.0,0.1
 2026-10-03,672:WA:SNTL,Olallie Meadows,4010,regional,0.0,0.0,55.9,0.0,0.0,0.0,0.2
@@ -727,7 +735,8 @@ date,station_triplet,station_name,elevation_ft,group,swe_in,depth_in,temp_f,prec
 2026-12-17,672:WA:SNTL,Olallie Meadows,4010,regional,6.1,19.0,32.0,0.6,23.2,13.6,40.2
 2026-12-18,672:WA:SNTL,Olallie Meadows,4010,regional,8.2,28.0,29.5,2.3,25.5,13.8,41.7
 2026-12-19,672:WA:SNTL,Olallie Meadows,4010,regional,9.1,37.0,26.1,0.8,26.3,14.7,42.2
-2026-12-20,672:WA:SNTL,Olallie Meadows,4010,regional,,,,,,15.1,42.6
+2026-12-20,672:WA:SNTL,Olallie Meadows,4010,regional,10.2,42.0,21.9,0.7,27.0,15.1,42.6
+2026-12-21,672:WA:SNTL,Olallie Meadows,4010,regional,,,,,,15.2,43.2
 2026-10-01,420:WA:SNTL,Cougar Mountain,3210,regional,0.0,0.0,50.5,0.0,0.0,0.0,0.1
 2026-10-02,420:WA:SNTL,Cougar Mountain,3210,regional,0.0,0.0,48.6,0.0,0.0,0.0,0.2
 2026-10-03,420:WA:SNTL,Cougar Mountain,3210,regional,0.0,0.0,59.9,0.0,0.0,0.0,0.2
@@ -808,4 +817,5 @@ date,station_triplet,station_name,elevation_ft,group,swe_in,depth_in,temp_f,prec
 2026-12-17,420:WA:SNTL,Cougar Mountain,3210,regional,1.6,4.0,39.7,0.3,20.0,4.5,31.4
 2026-12-18,420:WA:SNTL,Cougar Mountain,3210,regional,2.4,8.0,32.7,1.7,21.7,4.8,31.6
 2026-12-19,420:WA:SNTL,Cougar Mountain,3210,regional,3.5,19.0,30.6,1.0,22.7,5.0,31.8
-2026-12-20,420:WA:SNTL,Cougar Mountain,3210,regional,,,,,,5.1,33.0
+2026-12-20,420:WA:SNTL,Cougar Mountain,3210,regional,4.6,26.0,26.4,0.6,23.3,5.1,33.0
+2026-12-21,420:WA:SNTL,Cougar Mountain,3210,regional,,,,,,5.4,33.2
