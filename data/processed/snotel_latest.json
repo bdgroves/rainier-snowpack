@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-21",
- "generated": "2026-12-21T12:42Z",
+ "generated": "2026-12-21T21:30Z",
  "water_year": 2027,
  "wy_day": 82,
  "data_through": "2026-12-20",
@@ -19,16 +19,16 @@
   "median_in": 11.4,
   "pct_median": 91,
   "last_year_in": 5.0,
-  "precip_wytd_in": 19.9,
+  "precip_wytd_in": 20.3,
   "precip_median_in": 24.8,
-  "precip_pct_median": 80
+  "precip_pct_median": 82
  },
  "basin": {
   "swe_change_24h": 1.77,
-  "depth_change_24h": 9.4,
+  "depth_change_24h": 10.2,
   "days_since_snow": 1,
   "melt_alert": false,
-  "density_pct": 20.3
+  "density_pct": 18.3
  },
  "stations": [
   {
@@ -67,7 +67,7 @@
    "group": "rainier",
    "date": "2026-12-20",
    "swe_in": 13.2,
-   "depth_in": 41.0,
+   "depth_in": 72.0,
    "temp_f": 21.0,
    "median_swe_in": 17.6,
    "pct_median": 75,
@@ -76,10 +76,10 @@
    "precip_median_in": null,
    "precip_pct_median": null,
    "swe_change_24h": 2.6,
-   "depth_change_24h": 7.0,
+   "depth_change_24h": 14.0,
    "days_since_snow": 1,
    "melt_alert": false,
-   "density_pct": 32.2,
+   "density_pct": 18.3,
    "median_peak_in": 65.3,
    "median_peak_date": "2027-04-19",
    "median_onset_date": "2026-11-04",
@@ -126,9 +126,9 @@
    "median_swe_in": 11.8,
    "pct_median": 116,
    "last_year_swe_in": 7.7,
-   "precip_wytd_in": 14.1,
+   "precip_wytd_in": 16.5,
    "precip_median_in": 19.5,
-   "precip_pct_median": 72,
+   "precip_pct_median": 85,
    "swe_change_24h": 2.0,
    "depth_change_24h": 12.0,
    "days_since_snow": 1,
