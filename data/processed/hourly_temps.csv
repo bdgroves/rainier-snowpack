@@ -1,8 +1,4 @@
 datetime,station_name,elevation_ft,temp_f
-2026-12-22 12:00,Paradise,5150,18.9
-2026-12-22 13:00,Paradise,5150,19.2
-2026-12-22 14:00,Paradise,5150,19.6
-2026-12-22 15:00,Paradise,5150,19.0
 2026-12-22 16:00,Paradise,5150,19.2
 2026-12-22 17:00,Paradise,5150,18.7
 2026-12-22 18:00,Paradise,5150,18.7
@@ -47,10 +43,10 @@ datetime,station_name,elevation_ft,temp_f
 2026-12-24 09:00,Paradise,5150,29.8
 2026-12-24 10:00,Paradise,5150,30.2
 2026-12-24 11:00,Paradise,5150,30.9
-2026-12-22 12:00,Cayuse Pass,5260,20.7
-2026-12-22 13:00,Cayuse Pass,5260,20.3
-2026-12-22 14:00,Cayuse Pass,5260,20.8
-2026-12-22 15:00,Cayuse Pass,5260,19.9
+2026-12-24 12:00,Paradise,5150,31.6
+2026-12-24 13:00,Paradise,5150,31.6
+2026-12-24 14:00,Paradise,5150,31.6
+2026-12-24 15:00,Paradise,5150,30.4
 2026-12-22 16:00,Cayuse Pass,5260,19.6
 2026-12-22 17:00,Cayuse Pass,5260,19.6
 2026-12-22 18:00,Cayuse Pass,5260,19.8
@@ -95,10 +91,10 @@ datetime,station_name,elevation_ft,temp_f
 2026-12-24 09:00,Cayuse Pass,5260,30.2
 2026-12-24 10:00,Cayuse Pass,5260,30.7
 2026-12-24 11:00,Cayuse Pass,5260,31.1
-2026-12-22 12:00,Morse Lake,5400,12.7
-2026-12-22 13:00,Morse Lake,5400,13.6
-2026-12-22 14:00,Morse Lake,5400,12.6
-2026-12-22 15:00,Morse Lake,5400,11.1
+2026-12-24 12:00,Cayuse Pass,5260,31.8
+2026-12-24 13:00,Cayuse Pass,5260,31.6
+2026-12-24 14:00,Cayuse Pass,5260,32.0
+2026-12-24 15:00,Cayuse Pass,5260,31.3
 2026-12-22 16:00,Morse Lake,5400,13.3
 2026-12-22 17:00,Morse Lake,5400,11.3
 2026-12-22 18:00,Morse Lake,5400,11.3
@@ -143,10 +139,10 @@ datetime,station_name,elevation_ft,temp_f
 2026-12-24 09:00,Morse Lake,5400,31.3
 2026-12-24 10:00,Morse Lake,5400,31.6
 2026-12-24 11:00,Morse Lake,5400,32.0
-2026-12-22 12:00,Corral Pass,5810,21.4
-2026-12-22 13:00,Corral Pass,5810,25.0
-2026-12-22 14:00,Corral Pass,5810,23.9
-2026-12-22 15:00,Corral Pass,5810,21.0
+2026-12-24 12:00,Morse Lake,5400,32.5
+2026-12-24 13:00,Morse Lake,5400,32.4
+2026-12-24 14:00,Morse Lake,5400,32.9
+2026-12-24 15:00,Morse Lake,5400,32.0
 2026-12-22 16:00,Corral Pass,5810,14.5
 2026-12-22 17:00,Corral Pass,5810,12.2
 2026-12-22 18:00,Corral Pass,5810,10.4
@@ -191,10 +187,10 @@ datetime,station_name,elevation_ft,temp_f
 2026-12-24 09:00,Corral Pass,5810,28.8
 2026-12-24 10:00,Corral Pass,5810,
 2026-12-24 11:00,Corral Pass,5810,28.6
-2026-12-22 12:00,Bumping Ridge,4600,19.4
-2026-12-22 13:00,Bumping Ridge,4600,19.2
-2026-12-22 14:00,Bumping Ridge,4600,17.2
-2026-12-22 15:00,Bumping Ridge,4600,18.7
+2026-12-24 12:00,Corral Pass,5810,29.3
+2026-12-24 13:00,Corral Pass,5810,28.8
+2026-12-24 14:00,Corral Pass,5810,28.2
+2026-12-24 15:00,Corral Pass,5810,26.6
 2026-12-22 16:00,Bumping Ridge,4600,17.4
 2026-12-22 17:00,Bumping Ridge,4600,15.6
 2026-12-22 18:00,Bumping Ridge,4600,19.0
@@ -239,10 +235,10 @@ datetime,station_name,elevation_ft,temp_f
 2026-12-24 09:00,Bumping Ridge,4600,31.5
 2026-12-24 10:00,Bumping Ridge,4600,31.8
 2026-12-24 11:00,Bumping Ridge,4600,32.0
-2026-12-22 12:00,Skate Creek,3770,24.8
-2026-12-22 13:00,Skate Creek,3770,24.6
-2026-12-22 14:00,Skate Creek,3770,25.2
-2026-12-22 15:00,Skate Creek,3770,25.7
+2026-12-24 12:00,Bumping Ridge,4600,32.2
+2026-12-24 13:00,Bumping Ridge,4600,32.4
+2026-12-24 14:00,Bumping Ridge,4600,32.4
+2026-12-24 15:00,Bumping Ridge,4600,32.0
 2026-12-22 16:00,Skate Creek,3770,25.5
 2026-12-22 17:00,Skate Creek,3770,25.0
 2026-12-22 18:00,Skate Creek,3770,25.2
@@ -287,10 +283,10 @@ datetime,station_name,elevation_ft,temp_f
 2026-12-24 09:00,Skate Creek,3770,32.0
 2026-12-24 10:00,Skate Creek,3770,32.4
 2026-12-24 11:00,Skate Creek,3770,33.1
-2026-12-22 12:00,Mowich,3170,30.4
-2026-12-22 13:00,Mowich,3170,32.5
-2026-12-22 14:00,Mowich,3170,33.4
-2026-12-22 15:00,Mowich,3170,27.5
+2026-12-24 12:00,Skate Creek,3770,32.4
+2026-12-24 13:00,Skate Creek,3770,32.5
+2026-12-24 14:00,Skate Creek,3770,32.2
+2026-12-24 15:00,Skate Creek,3770,31.8
 2026-12-22 16:00,Mowich,3170,27.1
 2026-12-22 17:00,Mowich,3170,25.7
 2026-12-22 18:00,Mowich,3170,26.4
@@ -335,10 +331,10 @@ datetime,station_name,elevation_ft,temp_f
 2026-12-24 09:00,Mowich,3170,38.5
 2026-12-24 10:00,Mowich,3170,37.4
 2026-12-24 11:00,Mowich,3170,38.5
-2026-12-22 12:00,Huckleberry Creek,2250,21.6
-2026-12-22 13:00,Huckleberry Creek,2250,23.0
-2026-12-22 14:00,Huckleberry Creek,2250,24.3
-2026-12-22 15:00,Huckleberry Creek,2250,24.3
+2026-12-24 12:00,Mowich,3170,36.9
+2026-12-24 13:00,Mowich,3170,34.5
+2026-12-24 14:00,Mowich,3170,32.7
+2026-12-24 15:00,Mowich,3170,31.6
 2026-12-22 16:00,Huckleberry Creek,2250,23.5
 2026-12-22 17:00,Huckleberry Creek,2250,22.8
 2026-12-22 18:00,Huckleberry Creek,2250,22.5
@@ -383,10 +379,10 @@ datetime,station_name,elevation_ft,temp_f
 2026-12-24 09:00,Huckleberry Creek,2250,33.8
 2026-12-24 10:00,Huckleberry Creek,2250,34.2
 2026-12-24 11:00,Huckleberry Creek,2250,34.2
-2026-12-22 12:00,Olallie Meadows,4010,18.5
-2026-12-22 13:00,Olallie Meadows,4010,19.6
-2026-12-22 14:00,Olallie Meadows,4010,19.6
-2026-12-22 15:00,Olallie Meadows,4010,20.7
+2026-12-24 12:00,Huckleberry Creek,2250,35.6
+2026-12-24 13:00,Huckleberry Creek,2250,35.4
+2026-12-24 14:00,Huckleberry Creek,2250,34.3
+2026-12-24 15:00,Huckleberry Creek,2250,33.6
 2026-12-22 16:00,Olallie Meadows,4010,21.4
 2026-12-22 17:00,Olallie Meadows,4010,20.7
 2026-12-22 18:00,Olallie Meadows,4010,21.6
@@ -431,10 +427,10 @@ datetime,station_name,elevation_ft,temp_f
 2026-12-24 09:00,Olallie Meadows,4010,22.5
 2026-12-24 10:00,Olallie Meadows,4010,22.8
 2026-12-24 11:00,Olallie Meadows,4010,23.7
-2026-12-22 12:00,Cougar Mountain,3210,25.5
-2026-12-22 13:00,Cougar Mountain,3210,26.1
-2026-12-22 14:00,Cougar Mountain,3210,27.0
-2026-12-22 15:00,Cougar Mountain,3210,27.9
+2026-12-24 12:00,Olallie Meadows,4010,23.9
+2026-12-24 13:00,Olallie Meadows,4010,24.1
+2026-12-24 14:00,Olallie Meadows,4010,24.4
+2026-12-24 15:00,Olallie Meadows,4010,25.9
 2026-12-22 16:00,Cougar Mountain,3210,27.7
 2026-12-22 17:00,Cougar Mountain,3210,27.5
 2026-12-22 18:00,Cougar Mountain,3210,27.5
@@ -479,3 +475,7 @@ datetime,station_name,elevation_ft,temp_f
 2026-12-24 09:00,Cougar Mountain,3210,32.9
 2026-12-24 10:00,Cougar Mountain,3210,32.9
 2026-12-24 11:00,Cougar Mountain,3210,33.1
+2026-12-24 12:00,Cougar Mountain,3210,33.1
+2026-12-24 13:00,Cougar Mountain,3210,33.1
+2026-12-24 14:00,Cougar Mountain,3210,33.1
+2026-12-24 15:00,Cougar Mountain,3210,32.9
