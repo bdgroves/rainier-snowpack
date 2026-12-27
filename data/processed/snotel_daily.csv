@@ -85,7 +85,7 @@ date,station_triplet,station_name,elevation_ft,group,swe_in,depth_in,temp_f,prec
 2026-12-23,679:WA:SNTL,Paradise,5150,rainier,17.5,71.0,29.5,0.9,32.3,23.1,41.2
 2026-12-24,679:WA:SNTL,Paradise,5150,rainier,19.2,81.0,26.2,1.6,33.9,23.6,41.8
 2026-12-25,679:WA:SNTL,Paradise,5150,rainier,19.7,80.0,26.2,0.9,34.8,24.7,42.4
-2026-12-26,679:WA:SNTL,Paradise,5150,rainier,,,,,,25.4,42.8
+2026-12-26,679:WA:SNTL,Paradise,5150,rainier,21.0,88.0,25.7,0.9,35.7,25.4,42.8
 2026-12-27,679:WA:SNTL,Paradise,5150,rainier,,,,,,26.3,43.6
 2026-10-01,1085:WA:SNTL,Cayuse Pass,5260,rainier,0.0,0.0,49.8,,,0.0,0.0
 2026-10-02,1085:WA:SNTL,Cayuse Pass,5260,rainier,0.0,0.0,48.9,,,0.0,0.1
@@ -613,7 +613,7 @@ date,station_triplet,station_name,elevation_ft,group,swe_in,depth_in,temp_f,prec
 2026-12-23,941:WA:SNTL,Mowich,3170,rainier,2.7,14.0,39.7,0.2,17.5,0.4,18.4
 2026-12-24,941:WA:SNTL,Mowich,3170,rainier,2.3,10.0,35.1,0.4,17.9,0.4,18.4
 2026-12-25,941:WA:SNTL,Mowich,3170,rainier,2.4,9.0,39.0,0.1,18.0,0.4,18.6
-2026-12-26,941:WA:SNTL,Mowich,3170,rainier,,,,,,0.6,18.6
+2026-12-26,941:WA:SNTL,Mowich,3170,rainier,2.2,9.0,33.6,0.2,18.2,0.6,18.6
 2026-12-27,941:WA:SNTL,Mowich,3170,rainier,,,,,,0.6,18.8
 2026-10-01,928:WA:SNTL,Huckleberry Creek,2250,rainier,0.0,0.0,47.1,0.0,0.0,0.0,0.0
 2026-10-02,928:WA:SNTL,Huckleberry Creek,2250,rainier,0.0,0.0,51.6,0.0,0.0,0.0,0.1
