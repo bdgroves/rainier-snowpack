@@ -181,7 +181,7 @@ date,station_triplet,station_name,elevation_ft,group,swe_in,depth_in,temp_f,prec
 2026-12-27,1085:WA:SNTL,Cayuse Pass,5260,rainier,18.6,85.0,27.9,,,20.0,29.8
 2026-12-28,1085:WA:SNTL,Cayuse Pass,5260,rainier,18.7,81.0,30.7,,,21.0,30.8
 2026-12-29,1085:WA:SNTL,Cayuse Pass,5260,rainier,19.5,87.0,30.2,,,22.3,32.0
-2026-12-30,1085:WA:SNTL,Cayuse Pass,5260,rainier,20.0,,25.7,,,22.6,32.5
+2026-12-30,1085:WA:SNTL,Cayuse Pass,5260,rainier,20.0,88.0,25.7,,,22.6,32.5
 2026-12-31,1085:WA:SNTL,Cayuse Pass,5260,rainier,,,,,,23.1,
 2026-10-01,642:WA:SNTL,Morse Lake,5400,rainier,0.0,0.0,47.1,0.0,0.0,0.0,0.0
 2026-10-02,642:WA:SNTL,Morse Lake,5400,rainier,0.0,0.0,40.3,0.0,0.0,0.0,0.2

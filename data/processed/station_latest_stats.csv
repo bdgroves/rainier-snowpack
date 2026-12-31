@@ -1,7 +1,7 @@
 "date","station_triplet","station_name","elevation_ft","group","swe_in","depth_in","temp_f","precip_in","precip_wytd_in","median_swe_in","median_precip_wytd_in","pct_median"
 2026-12-30,"418:WA:SNTL","Corral Pass",5810,"rainier",16.3,66,21.9,0.1,17.9,14.3,21.6,114
 2026-12-30,"642:WA:SNTL","Morse Lake",5400,"rainier",25.3,96,25.9,0.2,29.4,21.8,35.6,116
-2026-12-30,"1085:WA:SNTL","Cayuse Pass",5260,"rainier",20,NA,25.7,NA,NA,22.6,32.5,88
+2026-12-30,"1085:WA:SNTL","Cayuse Pass",5260,"rainier",20,88,25.7,NA,NA,22.6,32.5,88
 2026-12-30,"679:WA:SNTL","Paradise",5150,"rainier",22.5,86,24.3,0.4,37,28,44.8,80
 2026-12-30,"375:WA:SNTL","Bumping Ridge",4600,"rainier",10.8,51,24.4,0.3,24.3,10.7,26.8,101
 2026-12-30,"672:WA:SNTL","Olallie Meadows",4010,"regional",15.5,52,27.1,0.2,32,19,48,82
