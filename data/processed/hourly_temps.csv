@@ -1,8 +1,4 @@
 datetime,station_name,elevation_ft,temp_f
-2026-12-31 00:00,Paradise,5150,24.3
-2026-12-31 01:00,Paradise,5150,24.8
-2026-12-31 02:00,Paradise,5150,24.4
-2026-12-31 03:00,Paradise,5150,25.3
 2026-12-31 04:00,Paradise,5150,25.3
 2026-12-31 05:00,Paradise,5150,25.3
 2026-12-31 06:00,Paradise,5150,25.9
@@ -42,11 +38,15 @@ datetime,station_name,elevation_ft,temp_f
 2027-01-01 16:00,Paradise,5150,27.3
 2027-01-01 17:00,Paradise,5150,25.5
 2027-01-01 18:00,Paradise,5150,25.0
-2027-01-01 19:00,Paradise,5150,
-2026-12-31 00:00,Cayuse Pass,5260,25.7
-2026-12-31 01:00,Cayuse Pass,5260,25.7
-2026-12-31 02:00,Cayuse Pass,5260,25.9
-2026-12-31 03:00,Cayuse Pass,5260,26.1
+2027-01-01 19:00,Paradise,5150,24.1
+2027-01-01 20:00,Paradise,5150,23.5
+2027-01-01 21:00,Paradise,5150,22.8
+2027-01-01 22:00,Paradise,5150,22.6
+2027-01-01 23:00,Paradise,5150,22.5
+2027-01-02 00:00,Paradise,5150,22.8
+2027-01-02 01:00,Paradise,5150,23.0
+2027-01-02 02:00,Paradise,5150,21.6
+2027-01-02 03:00,Paradise,5150,
 2026-12-31 04:00,Cayuse Pass,5260,26.2
 2026-12-31 05:00,Cayuse Pass,5260,26.2
 2026-12-31 06:00,Cayuse Pass,5260,26.2
@@ -86,11 +86,15 @@ datetime,station_name,elevation_ft,temp_f
 2027-01-01 16:00,Cayuse Pass,5260,27.1
 2027-01-01 17:00,Cayuse Pass,5260,26.2
 2027-01-01 18:00,Cayuse Pass,5260,25.3
-2027-01-01 19:00,Cayuse Pass,5260,
-2026-12-31 00:00,Morse Lake,5400,25.9
-2026-12-31 01:00,Morse Lake,5400,26.1
-2026-12-31 02:00,Morse Lake,5400,25.9
-2026-12-31 03:00,Morse Lake,5400,26.2
+2027-01-01 19:00,Cayuse Pass,5260,24.8
+2027-01-01 20:00,Cayuse Pass,5260,25.0
+2027-01-01 21:00,Cayuse Pass,5260,25.2
+2027-01-01 22:00,Cayuse Pass,5260,25.0
+2027-01-01 23:00,Cayuse Pass,5260,25.0
+2027-01-02 00:00,Cayuse Pass,5260,24.8
+2027-01-02 01:00,Cayuse Pass,5260,24.8
+2027-01-02 02:00,Cayuse Pass,5260,25.5
+2027-01-02 03:00,Cayuse Pass,5260,25.3
 2026-12-31 04:00,Morse Lake,5400,26.2
 2026-12-31 05:00,Morse Lake,5400,25.7
 2026-12-31 06:00,Morse Lake,5400,25.0
@@ -130,11 +134,15 @@ datetime,station_name,elevation_ft,temp_f
 2027-01-01 16:00,Morse Lake,5400,25.9
 2027-01-01 17:00,Morse Lake,5400,25.9
 2027-01-01 18:00,Morse Lake,5400,25.5
-2027-01-01 19:00,Morse Lake,5400,
-2026-12-31 00:00,Corral Pass,5810,21.9
-2026-12-31 01:00,Corral Pass,5810,22.6
-2026-12-31 02:00,Corral Pass,5810,21.0
-2026-12-31 03:00,Corral Pass,5810,23.2
+2027-01-01 19:00,Morse Lake,5400,25.2
+2027-01-01 20:00,Morse Lake,5400,25.2
+2027-01-01 21:00,Morse Lake,5400,25.3
+2027-01-01 22:00,Morse Lake,5400,25.3
+2027-01-01 23:00,Morse Lake,5400,25.2
+2027-01-02 00:00,Morse Lake,5400,24.8
+2027-01-02 01:00,Morse Lake,5400,24.6
+2027-01-02 02:00,Morse Lake,5400,23.0
+2027-01-02 03:00,Morse Lake,5400,
 2026-12-31 04:00,Corral Pass,5810,23.2
 2026-12-31 05:00,Corral Pass,5810,21.9
 2026-12-31 06:00,Corral Pass,5810,23.4
@@ -174,11 +182,15 @@ datetime,station_name,elevation_ft,temp_f
 2027-01-01 16:00,Corral Pass,5810,22.3
 2027-01-01 17:00,Corral Pass,5810,21.4
 2027-01-01 18:00,Corral Pass,5810,21.2
-2027-01-01 19:00,Corral Pass,5810,
-2026-12-31 00:00,Bumping Ridge,4600,24.4
-2026-12-31 01:00,Bumping Ridge,4600,24.3
-2026-12-31 02:00,Bumping Ridge,4600,25.5
-2026-12-31 03:00,Bumping Ridge,4600,24.4
+2027-01-01 19:00,Corral Pass,5810,20.7
+2027-01-01 20:00,Corral Pass,5810,21.0
+2027-01-01 21:00,Corral Pass,5810,20.7
+2027-01-01 22:00,Corral Pass,5810,20.7
+2027-01-01 23:00,Corral Pass,5810,20.5
+2027-01-02 00:00,Corral Pass,5810,20.3
+2027-01-02 01:00,Corral Pass,5810,20.8
+2027-01-02 02:00,Corral Pass,5810,20.1
+2027-01-02 03:00,Corral Pass,5810,
 2026-12-31 04:00,Bumping Ridge,4600,23.4
 2026-12-31 05:00,Bumping Ridge,4600,24.6
 2026-12-31 06:00,Bumping Ridge,4600,24.1
@@ -218,11 +230,15 @@ datetime,station_name,elevation_ft,temp_f
 2027-01-01 16:00,Bumping Ridge,4600,25.9
 2027-01-01 17:00,Bumping Ridge,4600,25.2
 2027-01-01 18:00,Bumping Ridge,4600,24.6
-2027-01-01 19:00,Bumping Ridge,4600,
-2026-12-31 00:00,Skate Creek,3770,28.8
-2026-12-31 01:00,Skate Creek,3770,29.3
-2026-12-31 02:00,Skate Creek,3770,29.3
-2026-12-31 03:00,Skate Creek,3770,29.5
+2027-01-01 19:00,Bumping Ridge,4600,24.3
+2027-01-01 20:00,Bumping Ridge,4600,24.4
+2027-01-01 21:00,Bumping Ridge,4600,24.4
+2027-01-01 22:00,Bumping Ridge,4600,24.3
+2027-01-01 23:00,Bumping Ridge,4600,23.9
+2027-01-02 00:00,Bumping Ridge,4600,23.0
+2027-01-02 01:00,Bumping Ridge,4600,22.8
+2027-01-02 02:00,Bumping Ridge,4600,22.5
+2027-01-02 03:00,Bumping Ridge,4600,
 2026-12-31 04:00,Skate Creek,3770,29.5
 2026-12-31 05:00,Skate Creek,3770,28.9
 2026-12-31 06:00,Skate Creek,3770,29.3
@@ -262,11 +278,15 @@ datetime,station_name,elevation_ft,temp_f
 2027-01-01 16:00,Skate Creek,3770,30.0
 2027-01-01 17:00,Skate Creek,3770,28.0
 2027-01-01 18:00,Skate Creek,3770,27.3
-2027-01-01 19:00,Skate Creek,3770,
-2026-12-31 00:00,Mowich,3170,34.9
-2026-12-31 01:00,Mowich,3170,35.8
-2026-12-31 02:00,Mowich,3170,36.0
-2026-12-31 03:00,Mowich,3170,36.5
+2027-01-01 19:00,Skate Creek,3770,27.1
+2027-01-01 20:00,Skate Creek,3770,26.2
+2027-01-01 21:00,Skate Creek,3770,27.7
+2027-01-01 22:00,Skate Creek,3770,27.0
+2027-01-01 23:00,Skate Creek,3770,26.4
+2027-01-02 00:00,Skate Creek,3770,24.8
+2027-01-02 01:00,Skate Creek,3770,24.4
+2027-01-02 02:00,Skate Creek,3770,24.1
+2027-01-02 03:00,Skate Creek,3770,23.5
 2026-12-31 04:00,Mowich,3170,36.7
 2026-12-31 05:00,Mowich,3170,36.3
 2026-12-31 06:00,Mowich,3170,36.9
@@ -306,11 +326,15 @@ datetime,station_name,elevation_ft,temp_f
 2027-01-01 16:00,Mowich,3170,35.6
 2027-01-01 17:00,Mowich,3170,32.9
 2027-01-01 18:00,Mowich,3170,32.9
-2027-01-01 19:00,Mowich,3170,
-2026-12-31 00:00,Huckleberry Creek,2250,33.3
-2026-12-31 01:00,Huckleberry Creek,2250,34.5
-2026-12-31 02:00,Huckleberry Creek,2250,30.2
-2026-12-31 03:00,Huckleberry Creek,2250,29.3
+2027-01-01 19:00,Mowich,3170,32.4
+2027-01-01 20:00,Mowich,3170,32.2
+2027-01-01 21:00,Mowich,3170,32.0
+2027-01-01 22:00,Mowich,3170,32.5
+2027-01-01 23:00,Mowich,3170,31.5
+2027-01-02 00:00,Mowich,3170,31.5
+2027-01-02 01:00,Mowich,3170,30.7
+2027-01-02 02:00,Mowich,3170,30.2
+2027-01-02 03:00,Mowich,3170,
 2026-12-31 04:00,Huckleberry Creek,2250,29.8
 2026-12-31 05:00,Huckleberry Creek,2250,29.8
 2026-12-31 06:00,Huckleberry Creek,2250,30.0
@@ -350,11 +374,15 @@ datetime,station_name,elevation_ft,temp_f
 2027-01-01 16:00,Huckleberry Creek,2250,32.5
 2027-01-01 17:00,Huckleberry Creek,2250,30.6
 2027-01-01 18:00,Huckleberry Creek,2250,29.5
-2027-01-01 19:00,Huckleberry Creek,2250,
-2026-12-31 00:00,Olallie Meadows,4010,27.1
-2026-12-31 01:00,Olallie Meadows,4010,27.1
-2026-12-31 02:00,Olallie Meadows,4010,26.1
-2026-12-31 03:00,Olallie Meadows,4010,26.4
+2027-01-01 19:00,Huckleberry Creek,2250,32.0
+2027-01-01 20:00,Huckleberry Creek,2250,28.9
+2027-01-01 21:00,Huckleberry Creek,2250,28.4
+2027-01-01 22:00,Huckleberry Creek,2250,28.8
+2027-01-01 23:00,Huckleberry Creek,2250,28.6
+2027-01-02 00:00,Huckleberry Creek,2250,28.9
+2027-01-02 01:00,Huckleberry Creek,2250,28.8
+2027-01-02 02:00,Huckleberry Creek,2250,27.9
+2027-01-02 03:00,Huckleberry Creek,2250,
 2026-12-31 04:00,Olallie Meadows,4010,26.6
 2026-12-31 05:00,Olallie Meadows,4010,26.6
 2026-12-31 06:00,Olallie Meadows,4010,26.2
@@ -395,10 +423,14 @@ datetime,station_name,elevation_ft,temp_f
 2027-01-01 17:00,Olallie Meadows,4010,28.2
 2027-01-01 18:00,Olallie Meadows,4010,27.7
 2027-01-01 19:00,Olallie Meadows,4010,27.5
-2026-12-31 00:00,Cougar Mountain,3210,31.5
-2026-12-31 01:00,Cougar Mountain,3210,31.5
-2026-12-31 02:00,Cougar Mountain,3210,32.2
-2026-12-31 03:00,Cougar Mountain,3210,35.4
+2027-01-01 20:00,Olallie Meadows,4010,26.6
+2027-01-01 21:00,Olallie Meadows,4010,25.9
+2027-01-01 22:00,Olallie Meadows,4010,26.6
+2027-01-01 23:00,Olallie Meadows,4010,27.5
+2027-01-02 00:00,Olallie Meadows,4010,26.6
+2027-01-02 01:00,Olallie Meadows,4010,27.5
+2027-01-02 02:00,Olallie Meadows,4010,27.0
+2027-01-02 03:00,Olallie Meadows,4010,25.7
 2026-12-31 04:00,Cougar Mountain,3210,33.3
 2026-12-31 05:00,Cougar Mountain,3210,32.7
 2026-12-31 06:00,Cougar Mountain,3210,32.2
@@ -438,4 +470,12 @@ datetime,station_name,elevation_ft,temp_f
 2027-01-01 16:00,Cougar Mountain,3210,33.4
 2027-01-01 17:00,Cougar Mountain,3210,33.4
 2027-01-01 18:00,Cougar Mountain,3210,33.3
-2027-01-01 19:00,Cougar Mountain,3210,
+2027-01-01 19:00,Cougar Mountain,3210,33.3
+2027-01-01 20:00,Cougar Mountain,3210,33.3
+2027-01-01 21:00,Cougar Mountain,3210,33.3
+2027-01-01 22:00,Cougar Mountain,3210,33.8
+2027-01-01 23:00,Cougar Mountain,3210,34.2
+2027-01-02 00:00,Cougar Mountain,3210,34.5
+2027-01-02 01:00,Cougar Mountain,3210,33.1
+2027-01-02 02:00,Cougar Mountain,3210,31.6
+2027-01-02 03:00,Cougar Mountain,3210,
